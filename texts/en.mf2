@@ -1,0 +1,14 @@
+# The words of the program vault, English (ADR 0057: MessageFormat 2). Every id needs a German twin in de.mf2.
+# Keys are the ones the four forms descriptions in forms/ name. No secret value is ever a text of this program.
+vault-list-title = Entries
+vault-list-empty-title = The vault is empty
+vault-list-empty-text = No entry yet. Only name, place and date are shown; the value stays in the vault.
+vault-detail-title = Entry
+vault-detail-empty-title = No entry chosen
+vault-detail-empty-text = Choose an entry in the list. Its value stays masked.
+vault-retention-title = Retention deadlines
+vault-retention-empty-title = No deadlines
+vault-retention-empty-text = No entry has a retention deadline yet.
+vault-audit-title = Audit log
+vault-audit-empty-title = The audit log is empty
+vault-audit-empty-text = Every action on an entry is recorded here: when, who, what.
