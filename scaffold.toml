@@ -1,0 +1,45 @@
+# Blueprint of fs-vault (schema 2, ADR 0099). A program is data only (CLAUDE.md section 12): no Rust, no logic, no own types.
+# The secrets live in the module `vault` (repo fs-module-vault); this program only describes how they are shown (forms) and how it is packaged.
+# Written 2026-12-01 (workflow programm-neu, base version). AI help: Claude Sonnet 5.5.
+schema = 2
+
+[program]
+name = "vault"
+version = "0.0.1"
+skeleton = "0.1.0"
+capability = "vault"
+summary = { en = "Passwords and secrets, kept safe", de = "Passwörter und Geheimnisse, sicher verwahrt" }
+description = { en = "Shows the entries of the vault (name, place, date), one entry, the retention deadlines and the audit log. A secret value stays masked; the vault gives it only to programs it allows.", de = "Zeigt die Einträge des Tresors (Name, Ort, Datum), einen Eintrag, die Aufbewahrungsfristen und das Audit-Protokoll. Ein geheimer Wert bleibt maskiert; der Tresor gibt ihn nur an Programme, die er erlaubt." }
+categories = ["Utility", "Security"]
+
+[contract]
+version = "0.1"
+id = "0x2f5c7a19d84e6b03"
+
+# Art 1: the vault module (repo fs-module-vault) owns the types Secret, Retention and AuditEntry.
+[[module]]
+name = "vault"
+kind = "standard"
+version = "0.0.1"
+
+# The four views (forms descriptions, import form). They come from fs-forms `forms/vault` at main 18c182db and are kept byte for byte (see KARTEN.md card 1).
+# `covers` is `all`: the contract of the module is not in fs-interfaces yet, so no method or field can be named (KARTEN.md card 2).
+[[frontend]]
+standard = "vault-list"
+layout = "forms/V-F1-liste.toml"
+covers = "all"
+
+[[frontend]]
+standard = "vault-detail"
+layout = "forms/V-F2-detail.toml"
+covers = "all"
+
+[[frontend]]
+standard = "vault-retention"
+layout = "forms/V-F3-fristen.toml"
+covers = "all"
+
+[[frontend]]
+standard = "vault-audit"
+layout = "forms/V-F4-audit.toml"
+covers = "all"

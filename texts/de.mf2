@@ -1,0 +1,14 @@
+# Die Wörter des Programms vault, Deutsch (ADR 0057: MessageFormat 2). Jede Kennung braucht ihr englisches Gegenstück in en.mf2.
+# Die Schlüssel sind die, die die vier Forms-Beschreibungen in forms/ nennen. Nie ist ein geheimer Wert ein Text dieses Programms.
+vault-list-title = Einträge
+vault-list-empty-title = Der Tresor ist leer
+vault-list-empty-text = Noch kein Eintrag. Gezeigt werden nur Name, Ort und Datum; der Wert bleibt im Tresor.
+vault-detail-title = Eintrag
+vault-detail-empty-title = Kein Eintrag gewählt
+vault-detail-empty-text = Wähle einen Eintrag in der Liste. Sein Wert bleibt maskiert.
+vault-retention-title = Aufbewahrungsfristen
+vault-retention-empty-title = Keine Fristen
+vault-retention-empty-text = Noch kein Eintrag hat eine Aufbewahrungsfrist.
+vault-audit-title = Audit-Protokoll
+vault-audit-empty-title = Das Audit-Protokoll ist leer
+vault-audit-empty-text = Jede Aktion an einem Eintrag steht hier: wann, wer, was.
