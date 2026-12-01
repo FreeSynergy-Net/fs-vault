@@ -1,0 +1,35 @@
+# Sample records of the type `Retention` (deletion periods of entries) for the timeline of V-F3.
+# UNVERIFIED AND NOT IN THE MODULE: fs-module-vault has no retention field yet (EntryMeta has none; the plan says Fristen, ADR 0108 E1).
+# `from`/`until` are placeholders for the planned fields, NOT a schema; replace them when the module names them (card in the report).
+# `label` is the label of an entry as in Secret.toml. No secret value is in this file.
+type = "Retention"
+
+[[record]]
+label = "Router-Zugang"
+from = "2026-11-02"
+until = "2027-02-02"
+kind = "password"
+
+[[record]]
+label = "Backup-Schluessel Nextcloud"
+from = "2026-10-05"
+until = "2026-11-20"
+kind = "api-key"
+
+[[record]]
+label = "Domain-Zugang"
+from = "2026-11-01"
+until = "2026-12-15"
+kind = "password"
+
+[[record]]
+label = "Alter FTP-Zugang"
+from = "2026-10-20"
+until = "2026-11-25"
+kind = "password"
+
+[form.bars-in-time]
+label = "label"
+start = "from"
+end = "until"
+lane = "kind"

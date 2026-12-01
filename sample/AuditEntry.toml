@@ -1,0 +1,53 @@
+# Sample records of the type `AuditEntry` (the audit log) for V-F4.
+# Field names are those of AuditEvent in fs-module-vault (crates/fs-vault/src/audit.rs): at, action (the words of Action::word), peer
+# (`module:<name>` or `program:<stem>`), purpose (dotted words). The log holds no value and no label; neither does this file.
+# `rows@1.0` has no channel "who": `peer` is shown in the channel `state` as a stand-in (card in the report).
+# UNVERIFIED: the type name `AuditEntry` comes from the plan, not from a schema.
+type = "AuditEntry"
+
+[[record]]
+at = "2026-11-27T08:12"
+action = "lease"
+peer = "module:mail"
+purpose = "mail.send-account"
+
+[[record]]
+at = "2026-11-27T08:12"
+action = "material"
+peer = "module:mail"
+purpose = "mail.send-account"
+
+[[record]]
+at = "2026-11-28T19:40"
+action = "rotate"
+peer = "program:fs-vault"
+
+[[record]]
+at = "2026-11-28T19:41"
+action = "submit"
+peer = "program:fs-vault"
+
+[[record]]
+at = "2026-11-28T19:42"
+action = "confirm"
+peer = "program:fs-vault"
+
+[[record]]
+at = "2026-11-29T07:05"
+action = "disable"
+peer = "program:fs-vault"
+
+[[record]]
+at = "2026-11-30T21:15"
+action = "lock"
+peer = "program:fs-vault"
+
+[[record]]
+at = "2026-12-01T09:00"
+action = "forget"
+peer = "program:fs-vault"
+
+[form.rows]
+label = "action"
+columns = "at"
+state = "peer"
